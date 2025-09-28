@@ -1,0 +1,56 @@
+/* Body allignment */
+body{
+    display: flex;
+    padding: 20px;
+    border: 20px;
+    margin: 20px;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    flex-direction: column;
+    background-color: thistle;
+}
+
+/* Style for the digital button */
+.digital{
+    background-color: black;
+    border-radius: 12px;
+    padding: 15px;
+    text-decoration: none;
+    font-size: larger;
+    margin-top: 50px;
+    color: white;
+    width: 70px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+/* Digital button hover */
+.digital:hover{
+    background-color: white;
+    color: black;
+    transform: scale(1.05);
+    transition: all 0.40s ease-out;
+}
+
+/* Style for the analogue button */
+.analogue{
+      background-color: black;
+    border-radius: 12px;
+    padding: 15px;
+    text-decoration: none;
+    font-size: larger;
+    margin-top: 20px;
+    color: white;
+    width: 70px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+/* Analogie button hover */
+.analogue:hover{
+    background-color: white;
+    color: black;
+    transform: scale(1.05);
+    transition: all 0.40s ease-out; 
+}
